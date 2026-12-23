@@ -1,0 +1,4 @@
+id,name,email,role,joined,score,source
+1,Ada Alder,lena.1@example.test,viewer,2024-07-09,47,letiz
+2,Gita Heath,dario.2@example.test,admin,2024-10-06,20,letiz
+3,Dario Flint,dario.3@example.test,viewer,2024-03-31,20,letiz

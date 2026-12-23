@@ -1,0 +1,9 @@
+{
+  "id": "id",
+  "name": "name",
+  "email": "email",
+  "role": "oneof:admin|editor|viewer",
+  "joined": "date:2024-01-01:2024-12-31",
+  "score": "int?:1:100",
+  "source": "oneof:letiz"
+}
